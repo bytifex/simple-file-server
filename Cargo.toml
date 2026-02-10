@@ -1,0 +1,15 @@
+[package]
+name = "simple-file-server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = { version = "0.8.8", features = ["macros"] }
+clap = { version = "4.5.57", features = ["derive"] }
+log = "0.4.29"
+tokio = { version = "1.49.0", features = ["rt", "rt-multi-thread", "macros"] }
+tower-http = { version = "0.6.8", features = ["fs"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
+
+axum-helpers = { git = "https://github.com/bytifex/axum-helpers.git" }
